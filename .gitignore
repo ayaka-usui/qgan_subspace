@@ -20,6 +20,9 @@ variance_analysis/
 # Managed outside the repository for now
 docs/
 analysis/
+robots/
+manuscripts/
+CLAUDE.md
 
 # For JupyterLab users:
 .ipynb_checkpoints/
